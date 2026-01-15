@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Başvuru</title>
+    <link rel="stylesheet" href="harici.css">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+        <a href="anasayfa1.html" class="nav-link">Ana Sayfa</a>
+        <a href="hakkimizda1.html" class="nav-link">Hakkımızda</a>
+        
+        <div class="nav-link dropdown">
+            <a href="dersler1.html" style="color:white;">
+                Dersler ▼
+            </a>
+            <div class="dropdown-content">
+                <a href="matematik.html">Matematik</a>
+                <a href="fen.html">Fen Bilimleri</a>
+                <a href="turkce.html">Türkçe</a>
+            </div>
+        </div>
+        <a href="galeri1.html" class="nav-link">Galeri</a>
+        <a href="iletisim1.html" class="nav-link">İletişim</a>
+        <a href="basvuru1.html" class="nav-link">Başvuru</a>
+    </nav>
+</header>
+
+    <div class="container">
+        <h1>Eğitim Başvuru Formu</h1>
+        <p class="text-center" style="margin-bottom: 30px;">Hayallerinize giden yolda ilk adımı atın. Lütfen formu eksiksiz doldurunuz.</p>
+        
+        <div class="form-container">
+            <form>
+                <div class="form-group">
+                    <label for="adsoyad">Adınız Soyadınız:</label>
+                    <input type="text" id="adsoyad" name="adsoyad" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefon">Telefon Numaranız:</label>
+                    <input type="text" id="telefon" name="telefon" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="eposta">E-posta Adresiniz:</label>
+                    <input type="email" id="eposta" name="eposta" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dogum">Doğum Tarihiniz:</label>
+                    <input type="date" id="dogum" name="dogum" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="okul">Mevcut Okul / Sınıf:</label>
+                    <input type="text" id="okul" name="okul" placeholder="Örn: 10. Sınıf Lise Adı" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="ders">Başvurmak İstediğiniz Ana Ders:</label>
+                    <select id="ders" name="ders" required>
+                        <option value="">Lütfen Seçiniz</option>
+                        <option value="matematik">Matematik</option>
+                        <option value="fen">Fen Bilimleri</option>
+                        <option value="turkce">Türkçe / Edebiyat</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="kaynak">Bizi Nereden Duydunuz?</label>
+                    <select id="kaynak" name="kaynak">
+                        <option value="sosyal">Sosyal Medya</option>
+                        <option value="tavsiye">Arkadaş Tavsiyesi</option>
+                        <option value="arama">Arama Motoru</option>
+                        <option value="diger">Diğer</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="hedef">Başvuru Amacınız / Hedefiniz (Kısaca):</label>
+                    <textarea id="hedef" name="hedef" rows="4"></textarea>
+                </div>
+
+                <div class="text-center">
+                    <button type="submit" class="submit-button">Başvuruyu Tamamla</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 | Rehberlik Hizmetleri</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

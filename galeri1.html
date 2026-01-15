@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeri</title>
+    <link rel="stylesheet" href="harici.css">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+        <a href="anasayfa1.html" class="nav-link">Ana Sayfa</a>
+        <a href="hakkimizda1.html" class="nav-link">Hakkımızda</a>
+        
+        <div class="nav-link dropdown">
+            <a href="dersler1.html" style="color:white;">
+                Dersler ▼
+            </a>
+            <div class="dropdown-content">
+                <a href="matematik.html">Matematik</a>
+                <a href="fen.html">Fen Bilimleri</a>
+                <a href="turkce.html">Türkçe</a>
+            </div>
+        </div>
+        <a href="galeri1.html" class="nav-link">Galeri</a>
+        <a href="iletisim1.html" class="nav-link">İletişim</a>
+        <a href="basvuru1.html" class="nav-link">Başvuru</a>
+    </nav>
+</header>
+</header>
+
+    <div class="container">
+        <h1>Galeri</h1>
+        <div class="galeri-konteynir">
+            <img class="galeri-item" src="Galeri/dersler.jfif" alt="Dersler">
+            <img class="galeri-item" src="Galeri/fen.jpeg" alt="Fen">          
+            <img class="galeri-item" src="Galeri/mat.jfif" alt="Matematik">
+            <img class="galeri-item" src="Galeri/oğrenci.jfif" alt="Öğrenci">           
+            <img class="galeri-item" src="Galeri/turkce.jpeg" alt="Türkçe">
+        </div>
+    </div>
+
+    <div id="imageModal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <footer>
+        <p>© 2025 | Galeri</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

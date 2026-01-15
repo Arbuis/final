@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>İletişim</title>
+    <link rel="stylesheet" href="harici.css">
+</head>
+<body>
+<header>
+    <nav class="navbar">
+        <a href="anasayfa1.html" class="nav-link">Ana Sayfa</a>
+        <a href="hakkimizda1.html" class="nav-link">Hakkımızda</a>
+        
+        <div class="nav-link dropdown">
+            <a href="dersler1.html" style="color:white;">
+                Dersler ▼
+            </a>
+            <div class="dropdown-content">
+                <a href="matematik.html">Matematik</a>
+                <a href="fen.html">Fen Bilimleri</a>
+                <a href="turkce.html">Türkçe</a>
+            </div>
+        </div>
+        <a href="galeri1.html" class="nav-link">Galeri</a>
+        <a href="iletisim1.html" class="nav-link">İletişim</a>
+        <a href="basvuru1.html" class="nav-link">Başvuru</a>
+    </nav>
+</header>
+
+    <div class="container text-center">
+        <h1>İletişim Bilgileri</h1>
+        
+        <div style="margin: 30px 0;">
+            <h3>Email: <span style="font-weight:normal">hocabul@ankara.com</span></h3>
+            <h3>Telefon: <span style="font-weight:normal">50123456789</span></h3>
+            <h3>Adres: <span style="font-weight:normal">Ankara Öğretim Mah. Ders Sk.</span></h3>
+        </div>
+
+        <div style="height: 400px; width: 100%; border-radius: 8px; overflow: hidden; margin-top: 20px;">
+            <script type="module" src="./index.js"></script>
+             <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyA6myHzS10YXdcazAFalmXvDkrYCp5cLc8&libraries=maps,marker&v=weekly" defer></script>
+             <gmp-map center="39.7814387, 32.8199561" zoom="10" map-id="DEMO_MAP_ID" style="height: 100%; width: 100%;">
+                <gmp-advanced-marker position="39.7814387, 32.8199561" title="Ankara, Gölbaşı"></gmp-advanced-marker>
+            </gmp-map>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 | İletişim ve Destek Hattı</p>
+    </footer>
+
+</body>
+</html>
